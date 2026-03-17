@@ -68,7 +68,9 @@
         null
           ? 'bg-neutral-500'
           : build.available
-            ? 'bg-green-600'
+            ? build.ipa
+              ? 'bg-green-600'
+              : 'bg-yellow-600'
             : 'bg-red-600'}"
         href={downloadUrl}
         target="_blank"
